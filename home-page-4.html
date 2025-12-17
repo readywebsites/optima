@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11"/>
+    <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+    <title>Optima</title>
+    <meta name='robots' content='noindex,follow'/>
+    <link rel='stylesheet'
+          href='http://fonts.googleapis.com/css?family=Roboto:100,100italic,300,300italic,400,400italic,700,700italic&#038;subset=latin,latin-ext,cyrillic,cyrillic-ext'
+          type='text/css' media='all'/>
+    <link rel='stylesheet'
+          href='http://fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,400,400italic,700,700italic&#038;subset=latin,latin-ext,cyrillic,cyrillic-ext'
+          type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/core.messages.min.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/prettyPhoto.min.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/idangerous.swiper.min.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='fonts/fontello/css/fontello.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/composer.css' type='text/css' media='all'/>
+    <link rel="stylesheet" href="css/flexslider.css" type="text/css">
+    <link rel='stylesheet' href='css/style.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/core.animation.css' type='text/css' media='all'/>
+    <link rel='stylesheet' href='css/responsive.css' type='text/css' media='all'/>
+    <script type='text/javascript' src='js/vendor/jquery-1.11.3.min.js'></script>
+    <script type='text/javascript' src='js/vendor/jquery-migrate-1.2.1.min.js'></script>
+    <script type='text/javascript' src='js/custom/add_title_to_link.js'></script>
+    <script src='js/vendor/jquery.flexslider-min.js'></script>
+
+    <!--[if IE 8]>
+    <link rel="stylesheet" type="text/css"
+          href="css/vc-ie8.css" media="screen">
+    <![endif]-->
+</head>
+
+<body class="body_style_fullscreen body_filled article_style_stretch top_panel_style_dark top_panel_opacity_solid top_panel_over menu_right">
+
+<div class="body_wrap">
+
+<div class="page_wrap">
+
+<div class="top_panel_fixed_wrap"></div>
+
+<header class="top_panel_wrap bg_tint_dark">
+
+<div class="menu_user_wrap">
+    <div class="content_wrap clearfix">
+        <div class="menu_user_area menu_user_right menu_user_nav_area">
+            <ul id="menu_user" class="menu_user_nav">
+                <li class="menu_user_cart">
+                    <a href="#" class="cart_button"><span>Cart</span> <b class="cart_total"><span class="amount">&#36;0.00</span></b></a>
+                    <ul class="widget_area sidebar_cart sidebar">
+                        <li>
+                            <div class="widget woocommerce widget_shopping_cart">
+                                <div class="hide_cart_widget_if_empty">
+                                    <div class="widget_shopping_cart_content"></div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="menu_user_bookmarks">
+                    <a href="#" class="bookmarks_show icon-star" title="Show bookmarks"></a>
+                    <ul class="bookmarks_list">
+                        <li>
+                            <a href="#" class="bookmarks_add icon-star-empty" title="Add the current page into bookmarks">Add bookmark</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="menu_user_register"><a href="#popup_registration" class="popup_link popup_register_link">Register</a>
+
+                    <div id="popup_registration" class="popup_wrap popup_registration bg_tint_light">
+                        <a href="#" class="popup_close"></a>
+
+                        <div class="form_wrap">
+                            <form name="registration_form" method="post" class="popup_form registration_form">
+                                <input type="hidden" name="redirect_to" value="#"/>
+
+                                <div class="form_left">
+                                    <div class="popup_form_field login_field iconed_field icon-user-2">
+                                        <input type="text" id="registration_username" name="registration_username"
+                                               value="" placeholder="User name (login)">
+                                    </div>
+                                    <div class="popup_form_field email_field iconed_field icon-mail-1">
+                                        <input type="text" id="registration_email" name="registration_email"
+                                               value="" placeholder="E-mail">
+                                    </div>
+                                    <div class="popup_form_field agree_field">
+                                        <input type="checkbox" value="agree" id="registration_agree"
+                                               name="registration_agree">
+                                        <label for="registration_agree">I agree with</label>
+                                        <a href="#">Terms &amp; Conditions</a>
+                                    </div>
+                                    <div class="popup_form_field submit_field">
+                                        <input type="submit" class="submit_button" value="Sign Up">
+                                    </div>
+                                </div>
+
+                                <div class="form_right">
+                                    <div class="popup_form_field password_field iconed_field icon-lock-1">
+                                        <input type="password" id="registration_pwd" name="registration_pwd" value=""
+                                               placeholder="Password">
+                                    </div>
+                                    <div class="popup_form_field password_field iconed_field icon-lock-1">
+                                        <input type="password" id="registration_pwd2" name="registration_pwd2" value=""
+                                               placeholder="Confirm Password">
+                                    </div>
+                                    <div class="popup_form_field description_field">Minimum 6 characters</div>
+                                </div>
+                            </form>
+                            <div class="result message_block"></div>
+                        </div>
+                        <!-- /.registration_wrap -->
+                    </div>
+                    <!-- /.user-popUp -->
+                </li>
+                <li class="menu_user_login"><a href="#popup_login" class="popup_link popup_login_link">Login</a>
+
+                    <div id="popup_login" class="popup_wrap popup_login bg_tint_light">
+                        <a href="#" class="popup_close"></a>
+
+                        <div class="form_wrap">
+                            <div class="form_left">
+                                <form action="#" method="post" name="login_form" class="popup_form login_form">
+                                    <input type="hidden" name="redirect_to" value="#">
+
+                                    <div class="popup_form_field login_field iconed_field icon-user-2">
+                                        <input type="text" id="log" name="log" value="" placeholder="Login or Email">
+                                    </div>
+                                    <div class="popup_form_field password_field iconed_field icon-lock-1">
+                                        <input type="password" id="password" name="pwd" value=""
+                                               placeholder="Password">
+                                    </div>
+                                    <div class="popup_form_field remember_field">
+                                        <a href="#" class="forgot_password">Forgot password?</a>
+                                        <input type="checkbox" value="forever" id="rememberme" name="rememberme">
+                                        <label for="rememberme">Remember me</label>
+                                    </div>
+                                    <div class="popup_form_field submit_field">
+                                        <input type="submit" class="submit_button" value="Login">
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="form_right">
+                                <div class="login_socials_title">You can login using your social profile</div>
+                                <div class="login_socials_list sc_socials sc_socials_size_tiny">
+                                    <div class="sc_socials_item">
+                                        <a href="#" target="_blank" class="social_icons social_facebook-circled">
+                                            <span class="icon-facebook-circled up"></span>
+                                            <span class="icon-facebook-circled"></span>
+                                        </a>
+                                    </div>
+                                    <div class="sc_socials_item">
+                                        <a href="#" target="_blank" class="social_icons social_twitter-circled">
+                                            <span class="icon-twitter-circled up"></span>
+                                            <span class="icon-twitter-circled"></span>
+                                        </a>
+                                    </div>
+                                    <div class="sc_socials_item">
+                                        <a href="#" target="_blank" class="social_icons social_gplus-circled">
+                                            <span class="icon-gplus-circled up"></span>
+                                            <span class="icon-gplus-circled"></span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="login_socials_problem"><a href="#">Problem with login?</a></div>
+                                <div class="result message_block"></div>
+                            </div>
+                        </div>
+                        <!-- /.login_wrap -->
+                    </div>
+                    <!-- /.popup_login -->
+                </li>
+
+            </ul>
+        </div>
+        <div class="menu_user_area menu_user_left menu_user_contact_area">
+            Contact us on <span style="color: #ffffff">0 800 123-4567</span> or
+            <a href="mailto:support@themerex.net" title="support@themerex.net">support@themerex.net</a>
+        </div>
+    </div>
+</div>
+
+<div class="menu_main_wrap logo_left">
+    <div class="content_wrap clearfix">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo2.png" class="logo_main" alt="">
+                <img src="images/logo2.png" class="logo_fixed" alt="">
+            </a>
+        </div>
+        <div class="search_wrap search_style_regular search_ajax" title="Open/close search form">
+            <a href="#" class="search_icon icon-search-2"></a>
+            <div class="search_form_wrap">
+                <form method="get" class="search_form" action="#">
+                    <button type="submit" class="search_submit" title="Search">Search</button>
+                    <input type="text" class="search_field" placeholder="Search" value="" name="s" title="Search"/>
+                </form>
+            </div>
+            <div class="search_results widget_area bg_tint_light">
+                <a class="search_results_close icon-delete-2"></a>
+                <div class="search_results_content"></div>
+            </div>
+        </div>
+        <a href="#" class="menu_main_responsive_button icon-iconmonstr-menu-icon"></a>
+        <nav role="navigation" class="menu_main_nav_area">
+            <ul id="menu_main" class="menu_main_nav">
+                <li class="menu-item current-menu-item current-menu-ancestor current-menu-parent menu-item-has-children">
+                    <a href="index.html">Home</a>
+                    <ul class="sub-menu">
+                        <li class="menu-item">
+                            <a href="index.html">Homepage</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="home-page-2.html">Homepage (Boxed)</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="home-page-3.html">Homepage 2</a>
+                        </li>
+                        <li class="menu-item current-menu-item">
+                            <a href="home-page-4.html">Homepage 3</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-item">
+                    <a href="services.html">Services</a>
+                </li>
+                <li class="menu-item menu-item-has-children">
+                    <a href="#">Features</a>
+                    <ul class="sub-menu">
+                        <li class="menu-item">
+                            <a href="shortcodes.html">Shortcodes</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="typography.html">Typography</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="infographic.html">Infographic</a>
+                        </li>
+                        <li class="menu-item menu-item-has-children">
+                            <a href="#">Pages</a>
+                            <ul class="sub-menu">
+                                <li class="menu-item">
+                                    <a href="departments.html">Company</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="departments.html">Departments</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="certificates.html">Certificates</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="career.html">Career</a></li>
+                                <li class="menu-item">
+                                    <a href="404-2.html">404</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="single-post.html">Single post</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="single-product.html">Single product</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-item">
+                    <a href="blog.html">Blog</a>
+                </li>
+                <li class="menu-item">
+                    <a href="shop.html">Store</a>
+                </li>
+                <li class="menu-item">
+                    <a href="contact.html">Contacts</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+</header>
+
+<section class="slider_wrap slider_fullscreen slider_alias_BigSlider">
+    <div id="slider-1" class="flexslider">
+        <ul class="slides">
+            <li>
+                <img src="images/big_slider1.jpg" alt=""/>
+                <div class="slide_description_wrapper content_wrap">
+                    <div class="slide_description">
+                        <h1 class="slide_title">Creating the <span class="accent_color">Future</span></h1>
+                        <h2 class="slide_subtitle">we improve people's lives</h2>
+                        <div class="slide_content">
+                            <ul class="sc_list sc_list_style_iconed icon_style_2">
+                                <li class="sc_list_item odd first">
+                                    <span class="sc_list_icon icon-iconmonstr-check-mark-icon"></span>appliances
+                                </li>
+                                <li class="sc_list_item even">
+                                    <span class="sc_list_icon icon-iconmonstr-check-mark-icon"></span>manufacturers
+                                </li>
+                            </ul>
+                            <ul class="sc_list sc_list_style_iconed icon_style_2">
+                                <li class="sc_list_item odd first">
+                                    <span class="sc_list_icon icon-iconmonstr-check-mark-icon"></span>equipent
+                                </li>
+                                <li class="sc_list_item even">
+                                    <span class="sc_list_icon icon-iconmonstr-check-mark-icon"></span>commodities
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li id="slide-2">
+                <img src="images/big_slider2.jpg" alt=""/>
+                <div class="slide_description_wrapper content_wrap">
+                    <div class="slide_description">
+                        <h1 class="slide_title">We Provide <span class="accent_color">Innovative</span> </h1>
+                        <h2 class="slide_subtitle">industrial solution</h2>
+                        <span class="slide_text"></span>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <img src="images/big_slider3.jpg" alt=""/>
+                <div class="slide_description_wrapper content_wrap">
+                    <div class="slide_description">
+                        <h1 class="slide_title">Use New <span class="accent_color">Industrial</span></h1>
+                        <h2 class="slide_subtitle">& commercial equipment</h2>
+                        <span class="slide_text"></span>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<div class="gradient">
+    <div class="content_wrap">
+        <div class="user_header_wrap">
+            <div class="sc_section bg_tint_none">
+                <div class="columns_wrap sc_columns columns_nofluid sc_columns_count_5">
+                    <div class="column-1_5 sc_column_item sc_column_item_1 odd first" style="text-align:center;">
+                        <figure class="sc_image  sc_image_shape_square">
+                            <img src="images/menu1.png" alt=""/>
+                        </figure>
+                        <div class="wpb_text_column wpb_content_element ">
+                            <div class="wpb_wrapper">
+                                <p><a href="#">Departments</a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_5 sc_column_item sc_column_item_2 even" style="text-align:center;">
+                        <figure class="sc_image  sc_image_shape_square">
+                            <img src="images/menu2.png" alt=""/>
+                        </figure>
+                        <div class="wpb_text_column wpb_content_element ">
+                            <div class="wpb_wrapper">
+                                <p><a href="#">Careers</a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_5 sc_column_item sc_column_item_3 odd" style="text-align:center;">
+                        <figure class="sc_image  sc_image_shape_square">
+                            <img src="images/menu3.png" alt=""/>
+                        </figure>
+                        <div class="wpb_text_column wpb_content_element ">
+                            <div class="wpb_wrapper">
+                                <p><a href="#">Our Stores</a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_5 sc_column_item sc_column_item_4 even" style="text-align:center;">
+                        <figure class="sc_image  sc_image_shape_square">
+                            <img src="images/menu4.png" alt=""/>
+                        </figure>
+                        <div class="wpb_text_column wpb_content_element ">
+                            <div class="wpb_wrapper">
+                                <p><a href="#">Infographics</a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_5 sc_column_item sc_column_item_5 odd" style="text-align:center;">
+                        <figure class="sc_image  sc_image_shape_square">
+                            <img src="images/menu5.png" alt=""/>
+                        </figure>
+                        <div class="wpb_text_column wpb_content_element ">
+                            <div class="wpb_wrapper">
+                                <p><a href="#">Services</a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="page_content_wrap">
+
+<div class="content">
+<article
+        class="itemscope post_item post_item_single post_featured_default post_format_standard post-1186 page type-page status-publish hentry"
+        itemscope itemtype="http://schema.org/Article">
+
+<section class="post_content" itemprop="articleBody">
+<div class="sc_reviews alignright"><!-- #TRX_REVIEWS_PLACEHOLDER# --></div>
+<div class="vc_row wpb_row vc_row-fluid">
+    <div class="vc_col-sm-12 wpb_column vc_column_container ">
+        <div class="wpb_wrapper">
+            <div class="sc_section bg_tint_none" data-animation="animated fadeInUp normal"
+                 style="background-color:#f7f7f9; ">
+                <div class="sc_section_overlay" style="">
+                    <div class="sc_section_content">
+                        <div class="sc_content content_wrap"
+                             style="margin-top:6.5em !important;margin-bottom:5em !important;">
+                            <h2 class="sc_title sc_title_regular sc_align_center bottom_border" style="text-align:center;">About Our Company</h2>
+
+                            <div class="wpb_text_column wpb_content_element ">
+                                <div class="wpb_wrapper">
+                                    <p style="text-align: center;">Our company’s goal is to connect you to our worldwide
+                                        sources of suppliers in record<br/>
+                                        time and to ensure that your deal is smooth and perfect</p>
+
+                                </div>
+                            </div>
+                            <div class="sc_section skills_hp bg_tint_none">
+                                <div class="columns_wrap sc_columns columns_nofluid sc_columns_count_4 our_company">
+                                    <div class="column-1_4 sc_column_item sc_column_item_1 odd first">
+                                        <div id="sc_skills_diagram_507674245"
+                                             class="sc_skills sc_skills_pie sc_skills_compact_on" data-type="pie"
+                                             data-subtitle="Skills">
+                                            <div class="sc_skills_item">
+                                                <canvas id="sc_skills_diagram_507674245_pie" class="sc_skills_pie_canvas"></canvas>
+                                                <div class="sc_skills_data">
+                                                    <div class="pie" data-start="0" data-stop="41" data-step="1"
+                                                         data-steps="100" data-max="100" data-speed="16"
+                                                         data-duration="656" data-color="#f74f08"
+                                                         data-bg_color="rgba(255,255,255,0.5)"
+                                                         data-border_color="rgba(0,0,0,0.01)" data-cutout="0"
+                                                         data-easing="easeOutCirc" data-ed="%">
+                                                        <input type="hidden" class="text" value=""/>
+                                                        <input type="hidden" class="percent" value="41"/>
+                                                        <input type="hidden" class="color" value="#f74f08"/>
+                                                    </div>
+                                                </div>
+                                                <div class="sc_skills_title"></div>
+                                            </div>
+                                        </div>
+                                        <h6 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                            style="margin-top:1.5em;text-align:center;">Market Expansion</h6>
+                                    </div>
+                                    <div class="column-1_4 sc_column_item sc_column_item_2 even">
+                                        <div id="sc_skills_diagram_68803264"
+                                             class="sc_skills sc_skills_pie sc_skills_compact_on" data-type="pie"
+                                             data-subtitle="Skills">
+                                            <div class="sc_skills_item">
+                                                <canvas id="sc_skills_diagram_68803264_pie" class="sc_skills_pie_canvas"></canvas>
+                                                <div class="sc_skills_data">
+                                                    <div class="pie" data-start="0" data-stop="56" data-step="1"
+                                                         data-steps="100" data-max="100" data-speed="19"
+                                                         data-duration="1064" data-color="#f74f08"
+                                                         data-bg_color="rgba(255,255,255,0.5)"
+                                                         data-border_color="rgba(0,0,0,0.01)" data-cutout="0"
+                                                         data-easing="easeOutCirc" data-ed="%">
+                                                        <input type="hidden" class="text" value=""/>
+                                                        <input type="hidden" class="percent" value="56"/>
+                                                        <input type="hidden" class="color" value="#f74f08"/>
+                                                    </div>
+                                                </div>
+                                                <div class="sc_skills_title"></div>
+                                            </div>
+                                        </div>
+                                        <h6 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                            style="margin-top:1.5em;text-align:center;">Employment Growth</h6>
+                                    </div>
+                                    <div class="column-1_4 sc_column_item sc_column_item_3 odd">
+                                        <div id="sc_skills_diagram_2133012369"
+                                             class="sc_skills sc_skills_pie sc_skills_compact_on" data-type="pie"
+                                             data-subtitle="Skills">
+                                            <div class="sc_skills_item">
+                                                <canvas id="sc_skills_diagram_2133012369_pie" class="sc_skills_pie_canvas"></canvas>
+                                                <div class="sc_skills_data">
+                                                    <div class="pie" data-start="0" data-stop="66" data-step="1"
+                                                         data-steps="100" data-max="100" data-speed="14"
+                                                         data-duration="924" data-color="#f74f08"
+                                                         data-bg_color="rgba(255,255,255,0.5)"
+                                                         data-border_color="rgba(0,0,0,0.01)" data-cutout="0"
+                                                         data-easing="easeOutCirc" data-ed="%">
+                                                        <input type="hidden" class="text" value=""/>
+                                                        <input type="hidden" class="percent" value="66"/>
+                                                        <input type="hidden" class="color" value="#f74f08"/>
+                                                    </div>
+                                                </div>
+                                                <div class="sc_skills_title"></div>
+                                            </div>
+                                        </div>
+                                        <h6 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                            style="margin-top:1.5em;text-align:center;">Investment Volume</h6>
+                                    </div>
+                                    <div class="column-1_4 sc_column_item sc_column_item_4 even">
+                                        <div id="sc_skills_diagram_743374552"
+                                             class="sc_skills sc_skills_pie sc_skills_compact_on" data-type="pie"
+                                             data-subtitle="Skills">
+                                            <div class="sc_skills_item">
+                                                <canvas id="sc_skills_diagram_743374552_pie" class="sc_skills_pie_canvas"></canvas>
+                                                <div class="sc_skills_data">
+                                                    <div class="pie" data-start="0" data-stop="90" data-step="1"
+                                                         data-steps="100" data-max="100" data-speed="31"
+                                                         data-duration="2790" data-color="#f74f08"
+                                                         data-bg_color="rgba(255,255,255,0.5)"
+                                                         data-border_color="rgba(0,0,0,0.01)" data-cutout="0"
+                                                         data-easing="easeOutCirc" data-ed="%">
+                                                        <input type="hidden" class="text" value=""/>
+                                                        <input type="hidden" class="percent" value="90"/>
+                                                        <input type="hidden" class="color" value="#f74f08"/>
+                                                    </div>
+                                                </div>
+                                                <div class="sc_skills_title"></div>
+                                            </div>
+                                        </div>
+                                        <h6 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                            style="margin-top:1.5em;text-align:center;">Wage Increase</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="vc_row wpb_row vc_row-fluid">
+    <div class="vc_col-sm-12 wpb_column vc_column_container ">
+        <div class="wpb_wrapper">
+            <div class="sc_section bg_tint_none" data-animation="animated fadeInUp normal"
+                 style="background-color:#ffffff; ">
+                <div class="sc_section_overlay" style="">
+                    <div class="sc_section_content">
+                        <div class="sc_content content_wrap"
+                             style="margin-top:6em !important;margin-bottom:5em !important;">
+                            <div class="columns_wrap sc_columns columns_nofluid sc_columns_count_4">
+                                <div class="column-1_4 sc_column_item sc_column_item_1 odd first"
+                                     style="text-align:none;">
+                                    <span class="sc_icon icon-delivery25 sc_icon_shape_none sc_icon_bg_custom aligncenter"
+                                        style="font-size:3.5174em; line-height: 1.2em;color:#f74f08;"></span>
+                                    <h4 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                        style="margin-top:1em;text-align:center;">Be the leader<br/>in the industry
+                                    </h4>
+
+                                    <div class="wpb_text_column wpb_content_element ">
+                                        <div class="wpb_wrapper">
+                                            <p style="text-align: center;">With our products and services, you don’t
+                                                have to convince your clients in your dominance<br/>
+                                                <a href="#"
+                                                   class="sc_button sc_button_square sc_button_style_style-8 sc_button_bg_custom sc_button_size_medium  sc_button_iconed inherit"
+                                                   style="margin-top:1em;">
+                                                    <span class="button-up">More Info</span>
+                                                    <span>More Info</span>
+                                                </a></p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="column-1_4 sc_column_item sc_column_item_2 even" style="text-align:none;">
+                                    <span class="sc_icon icon-factory25 sc_icon_shape_none sc_icon_bg_custom aligncenter"
+                                          style="font-size:3.5174em; line-height: 1.2em;color:#f74f08;"></span>
+                                    <h4 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                        style="margin-top:1em;text-align:center;">Our production<br/>technologies
+                                    </h4>
+
+                                    <div class="wpb_text_column wpb_content_element">
+                                        <div class="wpb_wrapper">
+                                            <p style="text-align: center;">We use engineering and manufacture technology
+                                                to make production faster, simpler and more efficient.<br/>
+                                                <a href="#"
+                                                   class="sc_button sc_button_square sc_button_style_style-8 sc_button_bg_custom sc_button_size_medium  sc_button_iconed inherit"
+                                                   style="margin-top:1em;">
+                                                    <span class="button-up">More Info</span>
+                                                    <span>More Info</span>
+                                                </a></p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="column-1_4 sc_column_item sc_column_item_3 odd" style="text-align:none;">
+                                    <span class="sc_icon icon-iconmonstr-bar-chart-6-icon sc_icon_shape_none sc_icon_bg_custom aligncenter"
+                                          style="font-size:3.5174em; line-height: 1.2em;color:#f74f08;"></span>
+                                    <h4 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                        style="margin-top:1em;text-align:center;">Your career<br/> opportunities
+                                    </h4>
+
+                                    <div class="wpb_text_column wpb_content_element ">
+                                        <div class="wpb_wrapper">
+                                            <p style="text-align: center;">In addition to an excellent work environment
+                                                we offer our employees competitive salaries<br/>
+                                                <a href="#"
+                                                   class="sc_button sc_button_square sc_button_style_style-8 sc_button_bg_custom sc_button_size_medium  sc_button_iconed inherit"
+                                                   style="margin-top:1em;">
+                                                    <span class="button-up">More Info</span>
+                                                    <span>More Info</span>
+                                                </a></p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="column-1_4 sc_column_item sc_column_item_4 even" style="text-align:none;">
+                                    <span class="sc_icon icon-world91 sc_icon_shape_none sc_icon_bg_custom aligncenter"
+                                          style="font-size:3.5174em; line-height: 1.2em;color:#f74f08;"></span>
+                                    <h4 class="sc_title sc_title_regular sc_align_center no_bottom_border"
+                                        style="margin-top:1em;text-align:center;">Training and<br/>development
+                                    </h4>
+
+                                    <div class="wpb_text_column wpb_content_element ">
+                                        <div class="wpb_wrapper">
+                                            <p style="text-align: center;">For better employee’s working experience, we
+                                                have implemented training &amp; development program<br/>
+                                                <a href="#"
+                                                   class="sc_button sc_button_square sc_button_style_style-8 sc_button_bg_custom sc_button_size_medium  sc_button_iconed inherit"
+                                                   style="margin-top:1em;">
+                                                    <span class="button-up">More Info</span>
+                                                    <span>More Info</span>
+                                                </a></p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="vc_row wpb_row vc_row-fluid">
+    <div class="vc_col-sm-12 wpb_column vc_column_container ">
+        <div class="wpb_wrapper">
+            <div class="sc_section bg_tint_none" data-animation="animated fadeInUp normal">
+                <div class="sc_content content_wrap">
+                    <div class="sc_section bg_tint_none" style="background-color:#f7f7f9; ">
+                        <div class="sc_section_overlay" style="">
+                            <div class="sc_section_content">
+                                <h2 class="sc_title sc_title_regular sc_align_center bottom_border"
+                                    style="margin-top:1.2em;text-align:center;">Testimonails</h2>
+
+                                <div id="sc_testimonials_1305555452"
+                                     class="sc_testimonials sc_slider_swiper swiper-slider-container sc_slider_nopagination sc_slider_controls bg_tint_light"
+                                     data-interval="7000" style="margin-bottom:5em;width:100%;">
+                                    <div class="slides swiper-wrapper">
+                                        <div class="swiper-slide" data-style="width:100%;" style="width:100%;">
+                                            <div class="sc_testimonial_item">
+                                                <div class="sc_testimonial_content">We have found our relationship with
+                                                    Industrial Company to be a very satisfying and mutually beneficial
+                                                    experience.<br/>
+                                                    Thank you for your outstanding products and services!
+                                                </div>
+                                                <div class="sc_testimonial_info">
+                                                    <div class="sc_testimonial_avatar">
+                                                        <img class="wp-post-image"
+                                                             width="70" height="70"
+                                                             alt="man.png"
+                                                             src="images/man-70x70.png">
+                                                    </div>
+                                                    <div class="sc_testimonial_author"
+                                                         style="float:left; text-align: left">
+                                                        <a href="#">Marcus</a><br>
+                                                        <a href="#">CEO, SOME CO.</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide" data-style="width:100%;" style="width:100%;">
+                                            <div class="sc_testimonial_item">
+                                                <div class="sc_testimonial_content">We have been working with Industrial
+                                                    Company for many years. They are the most reliable partners.<br/>
+                                                    Thank you for all your help through these years with our products.
+                                                </div>
+                                                <div class="sc_testimonial_info">
+                                                    <div class="sc_testimonial_avatar">
+                                                        <img class="wp-post-image"
+                                                             width="70" height="70"
+                                                             alt="woman.png"
+                                                             src="images/woman-70x70.png">
+                                                    </div>
+                                                    <div class="sc_testimonial_author"
+                                                         style="float:left; text-align: left">
+                                                        <a href="#">Joanna</a><br>
+                                                        <a href="#">CFO, GLOBAL LTD.</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sc_slider_controls_wrap">
+                                        <a class="sc_slider_prev" href="#"></a>
+                                        <a class="sc_slider_next" href="#"></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="vc_row wpb_row vc_row-fluid">
+    <div class="vc_col-sm-12 wpb_column vc_column_container ">
+        <div class="wpb_wrapper">
+            <div class="sc_section bg_tint_none" data-animation="animated fadeInUp normal"
+                 style="margin-top:7em !important;margin-bottom:6em !important; ">
+                <div class="sc_content content_wrap">
+                    <div class="columns_wrap sc_columns columns_nofluid sc_columns_count_3 save_money">
+                        <div class="column-2_3 sc_column_item sc_column_item_1 odd first span_2"
+                             style="text-align:none;">
+                            <h3 class="sc_title sc_title_regular no_bottom_border">Save Your Money</h3>
+
+                            <div class="sc_section block_pie bg_tint_none column-1_2">
+                                <div id="sc_skills_diagram_1193563565" class="sc_skills sc_skills_arc" data-type="arc"
+                                     data-subtitle="Skills">
+                                    <div class="sc_skills_legend">
+                                        <div class="sc_skills_legend_item">
+                                            <span class="sc_skills_legend_title" style="background-color:#f74f08">Mining</span>
+                                        </div>
+                                        <div class="sc_skills_legend_item">
+                                            <span class="sc_skills_legend_title" style="background-color:#f86020">Logistics</span>
+                                        </div>
+                                        <div class="sc_skills_legend_item">
+                                            <span class="sc_skills_legend_title" style="background-color:#f97239">Chemical</span>
+                                        </div>
+                                        <div class="sc_skills_legend_item">
+                                            <span class="sc_skills_legend_title" style="background-color:#f98352">Aircrafts</span>
+                                        </div>
+                                        <div class="sc_skills_legend_item">
+                                            <span class="sc_skills_legend_title" style="background-color:#fa956b">Textile</span>
+                                        </div>
+                                    </div>
+                                    <div id="sc_skills_diagram_1193563565_diagram" class="sc_skills_arc_canvas"></div>
+                                    <div class="sc_skills_data" style="display:none;">
+                                        <div class="arc">
+                                            <input type="hidden" class="text" value="Mining"/>
+                                            <input type="hidden" class="percent" value="98"/>
+                                            <input type="hidden" class="color" value="#f74f08"/>
+                                        </div>
+                                        <div class="arc">
+                                            <input type="hidden" class="text" value="Logistics"/>
+                                            <input type="hidden" class="percent" value="90"/>
+                                            <input type="hidden" class="color" value="#f86020"/>
+                                        </div>
+                                        <div class="arc">
+                                            <input type="hidden" class="text" value="Chemical"/>
+                                            <input type="hidden" class="percent" value="85"/>
+                                            <input type="hidden" class="color" value="#f97239"/>
+                                        </div>
+                                        <div class="arc">
+                                            <input type="hidden" class="text" value="Aircrafts"/>
+                                            <input type="hidden" class="percent" value="80"/>
+                                            <input type="hidden" class="color" value="#f98352"/>
+                                        </div>
+                                        <div class="arc">
+                                            <input type="hidden" class="text" value="Textile"/>
+                                            <input type="hidden" class="percent" value="75"/>
+                                            <input type="hidden" class="color" value="#fa956b"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sc_section block_pie bg_tint_none column-1_2">
+                                <div class="wpb_text_column wpb_content_element custom_1433511192651">
+                                    <div class="wpb_wrapper">
+                                        <p>Absolute customer’s and employee’s satisfaction has been the crucial goal of
+                                            our company since it’s establishment</p>
+
+                                        <p><strong>How it works?</strong><br/>
+                                            • Environmental Management<br/>
+                                            • Production Framework<br/>
+                                            • Career Opportunities<br/>
+                                            • Leadership Development</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sc_section block_pie bg_tint_none column-1_1">
+                                <div class="wpb_text_column wpb_content_element ">
+                                    <div class="wpb_wrapper">
+                                        <p><strong>We have</strong> business locations in almost 50 countries, and keep
+                                            delivering our products and services to around 80 countries and regions
+                                            throughout the globe. Based on our vast experiences and expertise, we help
+                                            our customers construct their industries worldwide. Being directed to
+                                            environmental care, we hold various environmental activities and social
+                                            action programs, such as the reduction and control of industrial waste.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="column-1_3 sc_column_item sc_column_item_3 odd after_span_2">
+                            <h3 class="sc_title sc_title_regular no_bottom_border">Industry Solution</h3>
+
+                            <div class="wpb_text_column wpb_content_element ">
+                                <div class="wpb_wrapper">
+                                    <div class="tw-chart-graph tw-animate tw-redraw with-list-desc" data-zero="false"
+                                         data-labels="Jan, Mar, May, Jul, Sep, Nov" data-type="Line" data-item-height=""
+                                         data-animation-delay="0" data-animation-offset="90%" style="">
+                                        <ul class="data" style="display: none;">
+                                            <li data-datas="800, 1100, 1400, 1100, 1300, 1100" data-fill-color="#fba783"
+                                                data-fill-text="Attribute 1"></li>
+                                            <li data-datas="400, 500, 700, 600, 600, 400" data-fill-color="#f98352"
+                                                data-fill-text="Attribute 2"></li>
+                                            <li data-datas="100, 200, 400, 300, 200, 100" data-fill-color="#f74f08"
+                                                data-fill-text="Attribute 3"></li>
+                                        </ul>
+                                        <canvas></canvas>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="wpb_text_column wpb_content_element custom_1434020433240">
+                                <div class="wpb_wrapper">
+                                    <p>Our industrial company delivers products and services<br/>
+                                        to many countries of the globe.</p>
+
+                                    <p>Our team is attentive to customers, and they work to make sure you receive only
+                                        the top quality products and services in a timely manner.</p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="vc_row wpb_row vc_row-fluid">
+    <div class="vc_col-sm-12 wpb_column vc_column_container ">
+        <div class="wpb_wrapper">
+            <div class="sc_section bg_tint_none" data-animation="animated fadeInUp normal"
+                 style="margin-bottom:1em !important;background-color:#f7f7f9; ">
+                <div class="sc_section_overlay" style="">
+                    <div class="sc_section_content">
+                        <div class="sc_content content_wrap"
+                             style="margin-top:5em !important;margin-bottom:5em !important;">
+                            <h2 class="sc_title sc_title_regular sc_align_center bottom_border" style="text-align:center;">Industrial News</h2>
+
+                            <div id="sc_blogger_1140869890"
+                                 class="sc_blogger  layout_date template_date  sc_blogger_horizontal no_description">
+                                <div id="sc_blogger_1140869890_scroll"
+                                     class="sc_scroll sc_scroll_horizontal sc_slider_noresize swiper-slider-container scroll-container"
+                                     style="width:100%;">
+                                    <div class="sc_scroll_wrapper swiper-wrapper">
+                                        <div class="sc_scroll_slide swiper-slide">
+                                            <div class="post_item sc_blogger_item" style="width:20%">
+                                                <div class="sc_blogger_date">
+                                                    <span class="day_month">28.01</span>
+                                                    <span class="year">2015</span>
+                                                </div>
+
+                                                <div class="post_content">
+                                                    <h6 class="post_title sc_title sc_blogger_title">
+                                                        <a href="#"> We Need a Manufacturing Renaissance </a>
+                                                    </h6>
+
+                                                    <div class="post_info">
+                                                        <span class="post_info_item post_info_posted_by">by
+                                                            <a href="#" class="post_info_author">root</a>
+                                                        </span>
+                                                        <span class="post_info_item post_info_counters">Comments
+                                                            <span class="post_info_counters_number">0</span>
+                                                        </span>
+                                                    </div>
+
+                                                </div>
+                                                <!-- /.post_content -->
+
+                                            </div>
+                                            <!-- /.post_item -->
+
+                                            <div class="post_item sc_blogger_item" style="width:20%">
+                                                <div class="sc_blogger_date">
+                                                    <span class="day_month">27.03</span>
+                                                    <span class="year">2015</span>
+                                                </div>
+
+                                                <div class="post_content">
+                                                    <h6 class="post_title sc_title sc_blogger_title">
+                                                        <a href="#"> Governmental Control Over Industries </a>
+                                                    </h6>
+
+                                                    <div class="post_info">
+                                                        <span class="post_info_item post_info_posted_by">by
+                                                            <a href="#" class="post_info_author">root</a>
+                                                        </span>
+                                                        <span class="post_info_item post_info_counters">Comments
+                                                            <span class="post_info_counters_number">3</span>
+                                                        </span>
+                                                    </div>
+
+                                                </div>
+                                                <!-- /.post_content -->
+
+                                            </div>
+                                            <!-- /.post_item -->
+
+                                            <div class="post_item sc_blogger_item" style="width:20%">
+                                                <div class="sc_blogger_date">
+                                                    <span class="day_month">16.04</span>
+                                                    <span class="year">2015</span>
+                                                </div>
+
+                                                <div class="post_content">
+                                                    <h6 class="post_title sc_title sc_blogger_title">
+                                                        <a href="#"> The World Is in Need of Full Utilization </a>
+                                                    </h6>
+
+                                                    <div class="post_info">
+                                                        <span class="post_info_item post_info_posted_by">by
+                                                            <a href="#" class="post_info_author">root</a>
+                                                        </span>
+                                                        <span class="post_info_item post_info_counters">Comments
+                                                            <span class="post_info_counters_number">0</span>
+                                                        </span>
+                                                    </div>
+
+                                                </div>
+                                                <!-- /.post_content -->
+
+                                            </div>
+                                            <!-- /.post_item -->
+
+                                            <div class="post_item sc_blogger_item" style="width:20%">
+                                                <div class="sc_blogger_date">
+                                                    <span class="day_month">11.05</span>
+                                                    <span class="year">2015</span>
+                                                </div>
+
+                                                <div class="post_content">
+                                                    <h6 class="post_title sc_title sc_blogger_title">
+                                                        <a href="#"> Your Cargo is Always Safe With Our Company </a>
+                                                    </h6>
+
+                                                    <div class="post_info">
+                                                        <span class="post_info_item post_info_posted_by">by
+                                                            <a href="#" class="post_info_author">root</a>
+                                                        </span>
+                                                        <span class="post_info_item post_info_counters">Comments
+                                                            <span class="post_info_counters_number">0</span>
+                                                        </span>
+                                                    </div>
+
+                                                </div>
+                                                <!-- /.post_content -->
+
+                                            </div>
+                                            <!-- /.post_item -->
+
+                                            <div class="post_item sc_blogger_item sc_blogger_item_last" style="width:20%">
+                                                <div class="sc_blogger_date">
+                                                    <span class="day_month">11.05</span>
+                                                    <span class="year">2015</span>
+                                                </div>
+
+                                                <div class="post_content">
+                                                    <h6 class="post_title sc_title sc_blogger_title">
+                                                        <a href="#"> Fast Growing Factories In the Entire Industry </a>
+                                                    </h6>
+
+                                                    <div class="post_info">
+                                                        <span class="post_info_item post_info_posted_by">by
+                                                            <a href="#" class="post_info_author">root</a>
+                                                        </span>
+                                                        <span class="post_info_item post_info_counters">Comments
+                                                            <span class="post_info_counters_number">0</span>
+                                                        </span>
+                                                    </div>
+
+                                                </div>
+                                                <!-- /.post_content -->
+
+                                            </div>
+                                            <!-- /.post_item -->
+
+                                        </div>
+                                    </div>
+                                    <div id="sc_blogger_1140869890_scroll_bar"
+                                         class="sc_scroll_bar sc_scroll_bar_horizontal sc_blogger_1140869890_scroll_bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- </section> class="post_content" itemprop="articleBody"> -->
+</article>
+<!-- </article> class="itemscope post_item post_item_single post_featured_default post_format_standard post-1186 page type-page status-publish hentry" itemscope itemtype="http://schema.org/Article"> -->
+<section class="related_wrap related_wrap_empty"></section>
+
+</div>
+<!-- </div> class="content"> -->
+</div>
+<!-- </.page_content_wrap> -->
+
+<footer class="contacts_wrap bg_tint_dark contacts_style_dark">
+    <div class="content_wrap">
+        <h2 class="footer_contact_title"> Contact Us </h2>
+
+        <div class="footer_contact_title_line"></div>
+        <div class="contacts_address">
+            <address class="address_right">
+                Phone: 1.800.123.4567<br>
+                Fax: 1.800.123.4566
+            </address>
+            <address class="address_left">
+                1234, Some Str.<br>
+                San Francisco, CA 94102, US
+            </address>
+        </div>
+        <div class="sc_socials sc_socials_size_big">
+            <div class="sc_socials_item">
+                <a href="#" target="_blank" class="social_icons social_facebook-circled">
+                    <span class="icon-facebook-circled up"></span>
+                    <span class="icon-facebook-circled"></span>
+                </a>
+            </div>
+            <div class="sc_socials_item">
+                <a href="#" target="_blank" class="social_icons social_pinterest-circled">
+                    <span class="icon-pinterest-circled up"></span>
+                    <span class="icon-pinterest-circled"></span>
+                </a>
+            </div>
+            <div class="sc_socials_item">
+                <a href="#" target="_blank" class="social_icons social_twitter-circled">
+                    <span class="icon-twitter-circled up"></span>
+                    <span class="icon-twitter-circled"></span>
+                </a>
+            </div>
+            <div class="sc_socials_item">
+                <a href="#" target="_blank" class="social_icons social_gplus-circled">
+                    <span class="icon-gplus-circled up"></span>
+                    <span class="icon-gplus-circled"></span>
+                </a>
+            </div>
+            <div class="sc_socials_item">
+                <a href="#" target="_blank" class="social_icons social_flickr-circled">
+                    <span class="icon-flickr-circled up"></span>
+                    <span class="icon-flickr-circled"></span>
+                </a>
+            </div>
+        </div>
+        <div class="sc_contact_form sc_contact_form_standard aligncenter" style="width:57%;">
+            <form id="sc_contact_form_251067573" data-formtype="contact" method="post" action="#">
+                <div class="sc_contact_form_info">
+                    <div class="sc_contact_form_item sc_contact_form_field label_over">
+                        <label class="required" for="sc_contact_form_username">Name</label>
+                        <input id="sc_contact_form_username" type="text" name="username" placeholder="Name *">
+                    </div>
+                    <div class="sc_contact_form_item sc_contact_form_field label_over">
+                        <label class="required" for="sc_contact_form_email">E-mail</label>
+                        <input id="sc_contact_form_email" type="text" name="email" placeholder="E-mail *">
+                    </div>
+                </div>
+                <div class="sc_contact_form_item sc_contact_form_message label_over">
+                    <label class="required" for="sc_contact_form_message">Message</label>
+                    <textarea id="sc_contact_form_message" name="message" placeholder="Message"></textarea>
+                </div>
+                <div class="sc_contact_form_item sc_contact_form_button">
+                    <button title="Submit">Submit</button>
+                </div>
+                <div class="result sc_infobox"></div>
+            </form>
+        </div>
+    </div>
+    <!-- /.content_wrap -->
+</footer>
+<!-- /.contacts_wrap -->
+
+<div class="copyright_wrap">
+    <div class="content_wrap">
+        <p>
+            <a href="http://themeforest.net/user/AncoraThemes">AncoraThemes</a>
+            © 2015 All rights reserved.
+            <a href="#">Terms of use</a>
+            and
+            <a href="#">Privacy Policy</a>
+        </p>
+    </div>
+</div>
+
+</div>
+<!-- /.page_wrap -->
+
+</div>
+<!-- /.body_wrap -->
+
+<a href="#" class="scroll_to_top icon-up-2" title="Scroll to top"></a>
+
+<div class="custom_html_section">
+</div>
+
+<script type='text/javascript' src='js/vendor/superfish.min.js'></script>
+<script type='text/javascript' src='js/vendor/jquery.slidemenu.min.js'></script>
+<script type='text/javascript' src='js/vendor/core.min.js'></script>
+<script type='text/javascript' src='js/vendor/chart.min.js'></script>
+<script type='text/javascript' src='js/vendor/diagram.raphael.min.js'></script>
+<script type='text/javascript' src='js/vendor/Graph.js'></script>
+<script type='text/javascript' src='js/vendor/idangerous.swiper-2.7.min.js'></script>
+<script type='text/javascript' src='js/vendor/idangerous.swiper.scrollbar-2.4.min.js'></script>
+
+<script type='text/javascript' src='js/custom/core.utils.min.js'></script>
+<script type='text/javascript' src='js/custom/core.init.js'></script>
+<script type='text/javascript' src='js/custom/shortcodes.js'></script>
+<script type='text/javascript' src='js/custom/core.messages.min.js'></script>
+<script type='text/javascript' src='js/custom/jquery.prettyPhoto.min.js'></script>
+
+</body>
+</html>
